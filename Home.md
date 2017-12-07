@@ -7,5 +7,5 @@ OpenCVProject is a small GUI which provides Image Editing Functions through Open
 # Dowload
 (coming soon)
 ## Installer
-[First Installer](http://nas-files.dynv6.net:63473/svn/install/OpenCV-Install.exe)
+[First Installer](http://nas-files.dynv6.net:63473/ftp/install/OpenCV-Install.exe)
 ## Zip
